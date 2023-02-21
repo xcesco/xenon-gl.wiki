@@ -38,7 +38,7 @@ Tipo di rotazione. Ne esiste una per ogni asse.
 ### Rotazione asse Z
 ![rotazioneZ](https://user-images.githubusercontent.com/8819631/220471337-16cad52e-4f70-4e05-9ebb-c3257c4f57b1.png)
 
-## rotate(float[] matrix, RotationType rotation, float angle)
+## rotate
 Moltiplica la matrice attualmente in corso (M) per la matrice di rotazione (R) i cui parametri sono stati passati a questo metodo. Gli angoli sono espressi in gradi.
 
 ```
@@ -132,6 +132,24 @@ Le rotazioni ammesse avvengono sui tre assi startX, startY, z:
 </td>
 </tr>
 </table>
+
+## translate
+Trasla la matrice attuale.
+
+![translationMatrix](https://user-images.githubusercontent.com/8819631/220475292-bf917fe3-f18f-4b53-97a7-716c79135769.png)
+
+Per traslare solo lungo un asse, basta impostare il modulo ad 1 e mettere il rispettivo fattore alla traslazione desiderata. Si è scelta questa soluzione in quanto è la più flessibile.
+
+## multiply
+Effettua la moltiplicazione della matrice per un vettore.
+
+![MatrixXVect-300x71](https://user-images.githubusercontent.com/8819631/220476951-c50a27a8-9747-4a4e-b7b9-62953c7317be.gif)
+
+## scaling
+Definisce una matrice che effettua lo scaling.
+
+![scalingMatrix](https://user-images.githubusercontent.com/8819631/220477923-b9f78109-4ef5-400f-a96f-2701b963cfae.png)
+
 
 
 

@@ -25,3 +25,115 @@ v[offset + 1]
 v[offset + 2]
 v[offset + 3]
 ```
+
+## RotationType
+Tipo di rotazione. Ne esiste una per ogni asse.
+
+### Rotazione asse X
+![rotazioneX](https://user-images.githubusercontent.com/8819631/220471202-2c8427bf-117a-4ad8-a395-7b810424fb0b.png)
+
+### Rotazione asse Y
+![rotazioneY](https://user-images.githubusercontent.com/8819631/220471305-191da91e-63bf-49db-b759-f9c9090a27ca.png)
+
+### Rotazione asse Z
+![rotazioneZ](https://user-images.githubusercontent.com/8819631/220471337-16cad52e-4f70-4e05-9ebb-c3257c4f57b1.png)
+
+## rotate(float[] matrix, RotationType rotation, float angle)
+Moltiplica la matrice attualmente in corso (M) per la matrice di rotazione (R) i cui parametri sono stati passati a questo metodo. Gli angoli sono espressi in gradi.
+
+```
+M'= M startX R
+```
+
+Un esempio:
+
+![rotations_example](https://user-images.githubusercontent.com/8819631/220471864-72055afd-090e-40ee-9e6c-d09004f6a839.jpg)
+
+Le rotazioni ammesse avvengono sui tre assi startX, startY, z:
+
+### Rotazione asse X:
+	
+<table>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/8819631/220472113-4f01d5eb-22e6-4c3e-a84e-e1455ed11ee0.png"/></td>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472182-7a5fb87a-8009-469a-b21e-40aee7500ad2.png"/></td>
+</tr>
+</table>
+
+### Rotazione asse Y:
+	
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472688-db2ec79a-a6d4-451c-9df8-5969c2b45d95.png"/></td>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472804-9f57d0d0-55ff-476a-a8d0-19cf239497d3.png"/>
+</td>
+</tr>
+</table>
+
+### Rotazione asse Z:
+	
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472908-2879933f-43d4-4afc-9af9-8f64d1abe8c5.png"/></td>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220473012-63e9ac2c-346a-45f2-9644-1b33951517bd.png"/>
+</td>
+</tr>
+</table>
+
+## buildPerspectiveProjectionMatrix
+Costruisce una matrice di proiezione.
+
+![camera_elements_example](https://user-images.githubusercontent.com/8819631/220473399-f66d9d47-9dcd-48fb-adf2-6021c5399340.jpg)
+
+## buildRotationMatrix
+Imposta la matrice come matrice di rotazione. L'angolo è espresso in gradi.
+
+Un esempio:
+
+![rotations_example](https://user-images.githubusercontent.com/8819631/220473751-6688319e-8a4f-4b4e-94d3-e7b222743903.jpg)
+
+Le rotazioni ammesse avvengono sui tre assi startX, startY, z:
+
+### Rotazione asse X:
+	
+<table>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/8819631/220472113-4f01d5eb-22e6-4c3e-a84e-e1455ed11ee0.png"/></td>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472182-7a5fb87a-8009-469a-b21e-40aee7500ad2.png"/></td>
+</tr>
+</table>
+
+### Rotazione asse Y:
+	
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472688-db2ec79a-a6d4-451c-9df8-5969c2b45d95.png"/></td>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472804-9f57d0d0-55ff-476a-a8d0-19cf239497d3.png"/>
+</td>
+</tr>
+</table>
+
+### Rotazione asse Z:
+	
+<table>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220472908-2879933f-43d4-4afc-9af9-8f64d1abe8c5.png"/></td>
+<td>
+<img src="https://user-images.githubusercontent.com/8819631/220473012-63e9ac2c-346a-45f2-9644-1b33951517bd.png"/>
+</td>
+</tr>
+</table>
+
+
+
+	
+

@@ -150,6 +150,12 @@ Definisce una matrice che effettua lo scaling.
 
 ![scalingMatrix](https://user-images.githubusercontent.com/8819631/220477923-b9f78109-4ef5-400f-a96f-2701b963cfae.png)
 
+## buildFrustumMatrix
+Crea una matrice per il frustum associato.
+
+![projection_example](https://user-images.githubusercontent.com/8819631/220481539-19685542-4389-4e88-8998-cf455b4c3f8d.gif)
+
+
 
 
 
